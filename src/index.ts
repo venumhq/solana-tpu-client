@@ -1,0 +1,15 @@
+export {
+  MatrixQuicTransport,
+  TpuClient,
+  createNoopLogger,
+  parseSocketAddress,
+  rankTpuAddresses,
+  resolveLeaderTpuAddresses,
+  signatureFromSerializedTransaction,
+  type ClusterNodeLike,
+  type Logger,
+  type QuicSendParams,
+  type QuicTransport,
+  type TpuClientOptions,
+  type TpuSendResult,
+} from './tpu-client.js';

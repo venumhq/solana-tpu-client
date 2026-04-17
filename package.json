@@ -1,0 +1,57 @@
+{
+  "name": "@venumdev/tpu-client",
+  "version": "0.1.0",
+  "description": "Minimal Solana TPU QUIC client for direct transaction sends",
+  "type": "module",
+  "packageManager": "pnpm@9.1.0",
+  "author": "Venum <hello@venum.dev>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/venumhq/solana-tpu-client.git"
+  },
+  "homepage": "https://github.com/venumhq/solana-tpu-client#readme",
+  "bugs": {
+    "url": "https://github.com/venumhq/solana-tpu-client/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "venum",
+    "solana",
+    "tpu",
+    "quic",
+    "typescript",
+    "transaction",
+    "client"
+  ],
+  "dependencies": {
+    "@matrixai/quic": "^2.0.9",
+    "@solana/web3.js": "^1.95.3",
+    "bs58": "^6.0.0",
+    "selfsigned": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "license": "MIT"
+}
